@@ -1,0 +1,15 @@
+{
+  "extracted_intent": "Find issues related to the DAG builder agent functionality or component",
+  "keywords": [
+    "DAG builder",
+    "DAG agent",
+    "DAG construction",
+    "pipeline builder",
+    "workflow agent",
+    "graph builder"
+  ],
+  "issue_types": [],
+  "statuses": [],
+  "jql": "",
+  "rationale": "The query centers on a specific component named 'DAG builder agent', so keywords focus on variations of that term (DAG, builder, agent) along with related conceptual terms like pipeline, workflow, and graph construction to capture issues that may reference this component using slightly different phrasing."
+}

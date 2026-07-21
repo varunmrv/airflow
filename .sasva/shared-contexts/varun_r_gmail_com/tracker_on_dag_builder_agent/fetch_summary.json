@@ -1,0 +1,8 @@
+{
+  "issues_found": 0,
+  "issues_detailed": 0,
+  "jql": "project = SR AND (text ~ \"DAG builder\" OR text ~ \"DAG agent\" OR text ~ \"DAG construction\" OR text ~ \"pipeline builder\" OR text ~ \"workflow agent\" OR text ~ \"graph builder\") ORDER BY updated DESC",
+  "files_written": [
+    "fetch_summary.json"
+  ]
+}
