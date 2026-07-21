@@ -1,0 +1,10 @@
+{
+  "extracted_intent": "Locate the specific Jira issue SR-112 and any related issues referencing it.",
+  "keywords": [
+    "SR-112"
+  ],
+  "issue_types": [],
+  "statuses": [],
+  "jql": "project = SR AND (key = SR-112 OR text ~ \"SR-112\")",
+  "rationale": "The input is a direct issue key, so the most reliable search is to fetch that exact issue plus any other issues that mention it in text (e.g., linked or referenced in comments/descriptions)."
+}

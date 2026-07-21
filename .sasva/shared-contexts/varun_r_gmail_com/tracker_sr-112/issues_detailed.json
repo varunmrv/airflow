@@ -1,0 +1,54 @@
+[
+  {
+    "key": "SR-113",
+    "summary": "Dark Mode Toggle for User Settings Page (SR-112)",
+    "type": "Epic",
+    "status": "ToDo",
+    "priority": "P2",
+    "assignee": "Unassigned",
+    "reporter": "Varun R",
+    "created": "2026-07-16T06:56:52.067+0530",
+    "updated": "2026-07-16T07:07:47.435+0530",
+    "resolved": null,
+    "resolution": "",
+    "labels": [
+      "prd-generated"
+    ],
+    "components": [],
+    "fix_versions": [],
+    "parent_key": "",
+    "parent_summary": "",
+    "subtask_count": 0,
+    "description": "Epic tracking delivery of a discoverable, persisted Light/Dark/Auto theme preference on a Settings page.  PRD reference: sasva-prd/PRD_SR-112_requirements.md Full report: sasva-prd/PRD_SR-112_report.html Source ticket: SR-112  Code touchpoints: - airflow-core/src/airflow/ui/src/context/colorMode/ - airflow-core/src/airflow/ui/src/layouts/Nav/UserSettingsButton.tsx - airflow-core/src/airflow/ui/src/router.tsx - airflow-core/src/airflow/migrations/versions/",
+    "comments": [],
+    "comments_count": 0
+  },
+  {
+    "key": "SR-112",
+    "summary": "Add Dark Mode Toggle to User Settings Page",
+    "type": "Story",
+    "status": "ToDo",
+    "priority": "P2",
+    "assignee": "Unassigned",
+    "reporter": "Varun R",
+    "created": "2026-07-16T02:15:53.789+0530",
+    "updated": "2026-07-16T07:08:04.558+0530",
+    "resolved": null,
+    "resolution": "",
+    "labels": [],
+    "components": [],
+    "fix_versions": [],
+    "parent_key": "",
+    "parent_summary": "",
+    "subtask_count": 0,
+    "description": "*Overview* As a user, I want to switch between light and dark themes from the Settings page so that I can use the application comfortably in low-light environments. *Background* Currently the application only supports a light theme. Users have requested a dark mode option to reduce eye strain and match their OS-level preferences. *Proposed Solution* Add a toggle switch in the User Settings page that allows users to switch between \"Light\" and \"Dark\" themes. The selected preference should persist across sessions. *Acceptance Criteria* # Given I am on the Settings page, when I toggle \"Dark Mode\", the UI theme switches immediately without a page reload. # Given I have selected Dark Mode, when I log out and log back in, my theme preference is retained. # Given the system supports \"Auto\" mode, when enabled, the theme should follow the OS-level appearance setting. # The toggle is accessible via keyboard navigation and screen readers (WCAG 2.1 AA compliant). # No visual regressions occur on existing light-themed pages. *Out of Scope* Custom theme color picker Per-page theme overrides *Technical Notes* Store user preference in the `user_preferences` table (new column: `theme_mode`). Use CSS variables for theme tokens to simplify switching. Consider `prefers-color-scheme` media query for the \"Auto\" option.",
+    "comments": [
+      {
+        "author": "Varun R",
+        "created": "2026-07-16T07:08:04.558+0530",
+        "body": "PRD and backlog generated for this ticket.  PRD artifacts (in sasva-prd/): - PRD_SR-112_requirements.md - PRD_SR-112_report.html - PRD_SR-112_jira-plan.md - PRD_SR-112_jira-import.json  Backlog created in Jira: - Epic: SR-113 - Dark Mode Toggle for User Settings Page - Story: SR-114 - Persist theme preference server-side (data model & migration) - SR-119, SR-120 - Story: SR-115 - Preferences API (GET/PUT) for theme_mode - SR-121, SR-122, SR-123 - Story: SR-116 - Settings page - Appearance (Light/Dark/Auto) control - SR-124, SR-125, SR-126, SR-127 - Story: SR-117 - Sync legacy nav dropdown toggle with persisted preference - SR-128 - Story: SR-118 - Accessibility & visual regression QA for Dark Mode Settings - SR-129, SR-130  All issues reference the PRD document in their description, and are linked with Blocks dependencies reflecting build order (data model -> API -> UI -> nav sync -> QA)."
+      }
+    ],
+    "comments_count": 1
+  }
+]

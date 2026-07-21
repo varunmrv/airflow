@@ -1,0 +1,17 @@
+{
+  "issues_found": 2,
+  "issues_detailed": 2,
+  "jql": "project = SR AND (key = SR-112 OR text ~ \"SR-112\")",
+  "project": "SR",
+  "type_breakdown": {
+    "Epic": 1,
+    "Story": 1
+  },
+  "status_breakdown": {
+    "ToDo": 2
+  },
+  "files_written": [
+    "issues_detailed.json",
+    "fetch_summary.json"
+  ]
+}
