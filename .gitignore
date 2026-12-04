@@ -341,5 +341,15 @@ dev/registry/providers.json
 /.github/skills/magpie-*
 !/.github/skills/magpie-setup
 
+# SASVA internal (auto-added for team mode)
+.sasva/snapshots/
+.sasva/builtin-tasks/
+.sasva/migration/
+.sasva/workflows/
+
 # Shared contexts (committed for team visibility)
 !.sasva/shared-contexts/
+
+# SASVA internal (auto-added for team mode)
+.sasva/chats/
+.sasva/generated-plans/
